@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://themojifactory.com/sitemap.xml
